@@ -1,2 +1,2 @@
 # unifyapps-faculty-recruitment-cv-screening
-An automated faculty recruitment and CV screening solution developed using UnifyApps, featuring AI-assisted candidate evaluation, CV processing, workflow automation, and application management.  Copy description
+An end-to-end AI-powered faculty recruitment platform featuring CV processing, candidate evaluation, research verification, university ranking validation, and centralized application management.  Copy description
